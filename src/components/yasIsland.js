@@ -1,0 +1,62 @@
+export const yasIsland = [
+  {
+    id: 73,
+    title: "Etihad Arena",
+    content:
+      "Etihad Arena is the UAE’s landmark of entertainment, the region's largest multi-purpose indoor arena set on the stunning waterfront of Yas Bay, offering world-class event space and hospitality. Designed with sustainability at its core, the venue offers a dynamic event space that can be easily transformed to host a variety of events including large-scale international concerts, sports games, corporate events, private functions and local community celebrations.",
+    videoSrc: "/profile/yas-island/1/video.mp4",
+    top: "77%",
+    left: "110%",
+    imgSrc: "/profile/yas-island/1/logo.png",
+    logoBg: "#fff",
+    video: true,
+  },
+  {
+    id: 74,
+    title: "Hilton Abu Dhabi <br/> Yas Island Cluster",
+    content:
+      "Our Hilton Resort, world-class hospitality in the most vibrant and spectacular setting. Prime waterfront location, at Yas Bay, enjoy the lively promenade boasting an abundance of restaurants and retail outlets, just outside our doors. Step out and experience Yas Theme Park access included in your room stay.",
+    videoSrc: "/profile/yas-island/2/video.mp4",
+    top: "72.2%",
+    left: "110%",
+    imgSrc: "/profile/yas-island/2/logo.png",
+    logoBg: "#fff",
+    video: true,
+  },
+  {
+    id: 75,
+    title: "W Abu Dhabi – Yas Island",
+    content:
+      "Welcome to W Abu Dhabi - Yas Island, a modern and sophisticated destination for an exhilarating island escape. As the only hotel in the world on top of a racetrack, W Abu Dhabi is located in the heart of buzzing Yas Island and just 10 minutes away from Abu Dhabi Airport: right at center of the action. With 499 vibrant guest rooms and suites, and a total of 3,520 square meters of event space, each corner offers spectacular views of the racetrack or Yas Marina. Discover a bold dining destination with six restaurants and bars, two rooftop pools, SPA and FIT. Get ready to Rev Up on or off track!",
+    videoSrc: "/profile/yas-island/3/video.mp4",
+    top: "67.6%",
+    left: "107%",
+    imgSrc: "/profile/yas-island/3/logo.png",
+    logoBg: "#fff",
+    video: true,
+  },
+  {
+    id: 76,
+    title: "Ethara ",
+    content: "",
+    videoSrc: "/profile/yas-island/5/video.mp4",
+    top: "85.8%",
+    left: "125.8%",
+    imgSrc: "/profile/yas-island/5/logo.png",
+    logoBg: "#c02035",
+    video: true,
+    inactive: true,
+  },
+  {
+    id: 77,
+    title: "Yas Plaza Hotels",
+    content:
+      "At the heart of Yas Island and minutes away from UAE's biggest global attractions and theme parks. For business, leisure or quality family time, we have you covered. Choice of six world-class hotels - Radisson Blu, Crowne Plaza, Centro, Rotana, Park Inn by Radisson and Staybridge Suites located at the most exciting leisure and entertainment destination. With 1,760 Room keys, private beach access, 21 Award-winning restaurants and bars and 25 Meetings and events facilities, Yas Plaza Hotels offer a world of possibilities. Designated pet-friendly rooms and zones are present throughout the hotels.",
+    videoSrc: "/profile/yas-island/5/bg.jpg",
+    top: "67.6%",
+    left: "101.5%",
+    imgSrc: "/profile/yas-island/5/logo.png",
+    logoBg: "#fff",
+    video: false,
+  },
+];
