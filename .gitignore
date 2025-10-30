@@ -33,3 +33,5 @@ public/profile/**/*.webm
 
 # Keep media placeholder or README
 !public/profile/**/README.md
+
+public/media

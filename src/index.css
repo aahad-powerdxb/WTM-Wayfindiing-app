@@ -25,4 +25,5 @@
 body {
   font-family: "AbuDhabiBasis-Regular";
   margin: 0;
+  overflow: hidden;
 }
