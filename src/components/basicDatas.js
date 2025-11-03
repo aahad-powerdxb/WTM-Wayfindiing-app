@@ -51,7 +51,7 @@ Al Dhafra is a place of tranquillity, space, and authenticity, boasting some of 
   },
   {
     id: 7,
-    title: "DCT ABU DHABI (Head Office)",
+    title: "DCT ABU DHABI (EUROPE OFFICES)",
     content: `Discover Abu Dhabi, the capital of the United Arab Emirates, where rich cultural heritage meets cutting-edge innovation. An unparalleled destination offering spans iconic landmarks, stunning natural landscapes, award-winning attractions, exciting gastronomy, and world-class entertainment and business events. In a place where vibrant culture meets economic opportunity, we connect global partners with the region’s dynamic growth story. Partner with us and unlock unrivalled access, immersive experiences and meaningful collaborations in a thriving gateway to the Middle East and beyond.`,
     booth: "45"
   },
@@ -93,7 +93,7 @@ Al Dhafra is a place of tranquillity, space, and authenticity, boasting some of 
   },
   {
     id: 14,
-    title: "FEDERAL AUTHORITY FOR IDENTITY,<br>CITIZENSHIP, CUSTOMS & PORT SECURITY",
+    title: "FEDERAL AUTHORITY FOR IDENTITY,<br> CITIZENSHIP, CUSTOMS & PORT SECURITY",
     content: `Federal Authority for Identity, Citizenship, Customs & Port Security (ICP) was established on Sha’ban 15, 1425H corresponding to September 29, 2004 under the name “Emirates Identity Authority” under Federal Law No. (2) for the year 2004 to establish the “Population Register and Emirates Identity Card Program”, which included recording personal and vital data for all population in the state and keeping them in electronic databases in coordination with the competent authorities, and issuing the Emirates ID Card for each individual to be registered and to contain the Emirates ID number, readable data and data stored on an electronic chip, which can be used in all entities.`,
     booth: "31"
   },
@@ -116,14 +116,7 @@ The absolute first of those is that we strongly believe in the importance of a p
     content: `Exceptional events happen here. Our sophisticated venues are ideal for exhibitions, big events, congresses, car launches, signature events, executive board meetings, and intimate occasions. Offering 2,946 sqm of flexible event space, including multiple ballrooms, multi-purpose meeting rooms, executive boardrooms, an outdoor courtyard, expansive terrace, 900 sqm of foyer space, and an events lounge on one level with a dedicated entrance and reception. Prime waterfront location on Yas Bay, 100m from Etihad Arena, near the world's largest indoor theme park.`,
     booth: "8"
   },
-  {
-    id: 18,
-    title: "INTERCONTINENTAL ABU DHABI <br> HOTEL AND RESIDENCES",
-    content: `InterContinental Hotel Abu Dhabi is a unique urban luxury resort. An icon of heritage and culture, opened by His Highness the late Sheikh Zayed Bin Sultan Al Nahyan. The hotels offer an unparalleled stay, experience of history, award winning dining options and comprehensive leisure facilities in an oasis of calm right in the heart of Abu Dhabi. All 390 rooms and suites offer sea or garden views.
- 
-Club InterContinental Hotel offers a higher level of luxury and exclusivity. The private Club Lounge overlooks the city and the coastline from the 18th floor with its outdoor terrace offering 360-degree views.`,
-    booth: "3"
-  },
+
   {
     id: 19,
     title: "JANNAH HOTELS & RESORTS",
@@ -150,7 +143,7 @@ Club InterContinental Hotel offers a higher level of luxury and exclusivity. The
   },
   {
     id: 23,
-    title: "MASARRA DESTINATION <br> MANAGEMENT COMPANY",
+    title: "MASARRA DESTINATION<br> MANAGEMENT COMPANY",
     content: `Masarra is a full-service Destination Management Company focused on curating a unique portfolio of experiences in Abu Dhabi and the UAE. With a team of destination experts passionate about the region’s offerings, we specialise in creating tailored destinaation experiences, MICE offerings, and golf and adventure activities that leave lasting impressions.`,
     booth: "5"
   },
@@ -315,4 +308,10 @@ TRAVCO offers a wide range of in destination services with dedicated staff speci
     content: `Zayed National Museum is located at the heart of Saadiyat Cultural District Abu Dhabi. The national museum of the United Arab Emirates celebrates the rich history, culture and stories of its people from ancient times to modern day. It tells the story of the UAE’s Founding Father, the late Sheikh Zayed bin Sultan Al Nahyan, whose enduring example still guides the nation and its people today. Through its exhibitions, research and public programmes, Zayed National Museum explores the origins of the values that Sheikh Zayed embodied and their lasting influence on the country he founded.`,
     booth: "2"
   },
+  {
+    id: 48,
+    title: "DCT ABU DHABI",
+    content: `Discover Abu Dhabi, the capital of the United Arab Emirates, where rich cultural heritage meets cutting-edge innovation. An unparalleled destination offering spans iconic landmarks, stunning natural landscapes, award-winning attractions, exciting gastronomy, and world-class entertainment and business events. In a place where vibrant culture meets economic opportunity, we connect global partners with the region’s dynamic growth story. Partner with us and unlock unrivalled access, immersive experiences and meaningful collaborations in a thriving gateway to the Middle East and beyond.`,
+    booth: "3"
+  }
 ];

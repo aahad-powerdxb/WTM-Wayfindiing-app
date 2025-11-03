@@ -1,5 +1,26 @@
 @echo off
-cd wayfinder
-start chrome http://localhost:5173 --new-tab --kiosk --disable-pinch
-npm run dev
+REM Ensure we run from the script directory
+cd /d "%~dp0"
+
+REM Start the Vite dev server in a new terminal window and keep it open
+start "DevServer" cmd /k "npm run dev"
+
+REM Wait for the dev server to become available on ports 3000..3010
+set PORT=
+for /L %%p in (3000,1,3010) do (
+	REM Try a quick request to see if the server responds on this port
+	powershell -NoProfile -Command "try { $r = Invoke-WebRequest -Uri 'http://localhost:%%p/' -UseBasicParsing -TimeoutSec 2; if ($r.StatusCode -ge 200) { Write-Output(%%p); exit 0 } } catch { } ; exit 1" >nul 2>&1
+	if not errorlevel 1 (
+		set PORT=%%p
+		goto :FOUND_PORT
+	)
+)
+
+:FOUND_PORT
+if "%PORT%"=="" set PORT=3000
+
+REM Open Chrome in kiosk mode to the dev server URL
+start "" "chrome" "http://localhost:%PORT%/" --new-window --kiosk --disable-pinch
+
+echo Launched Chrome to http://localhost:%PORT%/
 pause
